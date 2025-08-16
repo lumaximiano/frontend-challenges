@@ -1,0 +1,81 @@
+body {
+    font-family: sans-serif;
+    background-color: #f0f2f5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.validator-container {
+    background: #fff;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    width: 100%;
+    max-width: 400px;
+}
+
+h2 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+#password-input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 1rem;
+    box-sizing: border-box;
+}
+
+#rules-list {
+    margin-top: 20px;
+}
+
+#rules-list ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+#rules-list li {
+    color: #666;
+    margin-bottom: 10px;
+    transition: color 0.3s ease;
+}
+
+#rules-list li i {
+    margin-right: 10px;
+    font-size: 0.7rem;
+    transition: color 0.3s ease;
+}
+
+/* A MÁGICA ACONTECE AQUI */
+/* Estilo para quando uma regra for VÁLIDA */
+#rules-list li.valid {
+    color: #28a745; /* Verde sucesso */
+    text-decoration: line-through; /* Riscado */
+}
+
+#rules-list li.valid i::before {
+    content: '\f00c'; /* Código do ícone de check do Font Awesome */
+    font-family: 'Font Awesome 6 Free';
+    font-weight: 900;
+}
+
+.password-wrapper {
+    position: relative;
+}
+
+/* O ícone do olho */
+#toggle-password {
+    position: absolute;
+    top: 50%;
+    right: 15px;
+    transform: translateY(-50%);
+    cursor: pointer;
+    color: #999;
+}
