@@ -53,15 +53,13 @@ h2 {
     transition: color 0.3s ease;
 }
 
-/* A MÁGICA ACONTECE AQUI */
-/* Estilo para quando uma regra for VÁLIDA */
 #rules-list li.valid {
-    color: #28a745; /* Verde sucesso */
-    text-decoration: line-through; /* Riscado */
+    color: #28a745;
+    text-decoration: line-through;
 }
 
 #rules-list li.valid i::before {
-    content: '\f00c'; /* Código do ícone de check do Font Awesome */
+    content: '\f00c';
     font-family: 'Font Awesome 6 Free';
     font-weight: 900;
 }
@@ -70,7 +68,6 @@ h2 {
     position: relative;
 }
 
-/* O ícone do olho */
 #toggle-password {
     position: absolute;
     top: 50%;
